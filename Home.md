@@ -20,7 +20,6 @@ Ci-dessous vous pourrez donc retrouver sa représentation graphique avec axeX : 
 
 ![modele_rl](https://user-images.githubusercontent.com/22053362/80545629-25d42480-89b4-11ea-8d62-c946b0e6f1ce.png)
 
-
 En effet comme une maladie évolue progressivement dans le corps en fonction du temps un autre modèle simple à été utilisé simuler ce fait. 
 La maladie évolue sur 12 jours, elle croît donc de manière linéaire de t=0 (date de la contraction de la maladie) à t=6 où elle atteindra un pic puis va décroitre de la même manière jusqu’à atteindre de nouveau 0% à t=12.
 
