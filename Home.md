@@ -1,10 +1,3 @@
-####
-Wiki
-####
-
-************
-Voici un explication détaillée de la modélisation de la maladie 
-************
 # La maladie
 L’épidémie d’un point de vue pathologique comprend :
 
