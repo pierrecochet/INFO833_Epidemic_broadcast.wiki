@@ -1,4 +1,4 @@
-# La maladie
+# La pathologie
 L’épidémie d’un point de vue pathologique comprend :
 
 -	Un risque de létalité pour l’humain représenté par un modèle mathématique
